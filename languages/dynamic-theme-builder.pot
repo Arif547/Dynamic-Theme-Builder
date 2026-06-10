@@ -1,0 +1,250 @@
+# Copyright (C) 2024 Dynamic Theme Builder
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dynamic Theme Builder for Elementor Free 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com\n"
+"POT-Creation-Date: 2024-01-01T00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-01-01T00:00:00+00:00\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: Dynamic Theme Builder\n"
+
+#. Plugin Name of the plugin
+msgid "Dynamic Theme Builder for Elementor Free"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://example.com/dynamic-theme-builder"
+msgstr ""
+
+#. Description of the plugin
+msgid "A complete Theme Builder system for Elementor Free."
+msgstr ""
+
+#. Author of the plugin
+msgid "Dynamic Theme Builder"
+msgstr ""
+
+#: dynamic-theme-builder.php
+msgid "Dynamic Theme Builder for Elementor Free"
+msgstr ""
+
+#: dynamic-theme-builder.php
+msgid "Elementor Free"
+msgstr ""
+
+#: dynamic-theme-builder.php
+msgid "\"%1$s\" requires %2$s to be installed and activated."
+msgstr ""
+
+#: dynamic-theme-builder.php
+msgid "\"%1$s\" requires Elementor version %2$s or greater."
+msgstr ""
+
+#: dynamic-theme-builder.php
+msgid "\"%1$s\" requires PHP version %2$s or greater."
+msgstr ""
+
+#: includes/PostTypes.php
+msgid "Theme Templates"
+msgstr ""
+
+#: includes/PostTypes.php
+msgid "Theme Template"
+msgstr ""
+
+#: includes/PostTypes.php
+msgid "Single Post"
+msgstr ""
+
+#: includes/PostTypes.php
+msgid "Single Page"
+msgstr ""
+
+#: includes/PostTypes.php
+msgid "Archive"
+msgstr ""
+
+#: includes/PostTypes.php
+msgid "Category Archive"
+msgstr ""
+
+#: includes/PostTypes.php
+msgid "Tag Archive"
+msgstr ""
+
+#: includes/PostTypes.php
+msgid "Search Results"
+msgstr ""
+
+#: includes/PostTypes.php
+msgid "Author Archive"
+msgstr ""
+
+#: includes/PostTypes.php
+msgid "404 Page"
+msgstr ""
+
+#: admin/Admin.php
+msgid "Theme Builder"
+msgstr ""
+
+#: admin/Admin.php
+msgid "Templates"
+msgstr ""
+
+#: admin/Admin.php
+msgid "Conditions"
+msgstr ""
+
+#: admin/Admin.php
+msgid "Settings"
+msgstr ""
+
+#: admin/Admin.php
+msgid "Tools"
+msgstr ""
+
+#: admin/Ajax.php
+msgid "Security check failed."
+msgstr ""
+
+#: admin/Ajax.php
+msgid "Insufficient permissions."
+msgstr ""
+
+#: admin/Ajax.php
+msgid "Invalid template."
+msgstr ""
+
+#: admin/Ajax.php
+msgid "Conditions saved."
+msgstr ""
+
+#: admin/Ajax.php
+msgid "Template not found."
+msgstr ""
+
+#: admin/Ajax.php
+msgid "(Copy)"
+msgstr ""
+
+#: admin/Ajax.php
+msgid "Template duplicated successfully."
+msgstr ""
+
+#: admin/Ajax.php
+msgid "Template deleted."
+msgstr ""
+
+#: widgets/PostTitle.php
+msgid "Post Title"
+msgstr ""
+
+#: widgets/PostFeaturedImage.php
+msgid "Featured Image"
+msgstr ""
+
+#: widgets/PostExcerpt.php
+msgid "Post Excerpt"
+msgstr ""
+
+#: widgets/PostContent.php
+msgid "Post Content"
+msgstr ""
+
+#: widgets/PostMeta.php
+msgid "Post Meta"
+msgstr ""
+
+#: widgets/AuthorBox.php
+msgid "Author Box"
+msgstr ""
+
+#: widgets/RelatedPosts.php
+msgid "Related Posts"
+msgstr ""
+
+#: widgets/PostComments.php
+msgid "Post Comments"
+msgstr ""
+
+#: widgets/PostNavigation.php
+msgid "Post Navigation"
+msgstr ""
+
+#: widgets/ReadingTime.php
+msgid "Reading Time"
+msgstr ""
+
+#: widgets/Breadcrumbs.php
+msgid "Breadcrumbs"
+msgstr ""
+
+#: widgets/ShareButtons.php
+msgid "Share Buttons"
+msgstr ""
+
+#: dynamic-tags/PostTitleTag.php
+msgid "Post Title"
+msgstr ""
+
+#: dynamic-tags/PostContentTag.php
+msgid "Post Content"
+msgstr ""
+
+#: dynamic-tags/PostExcerptTag.php
+msgid "Post Excerpt"
+msgstr ""
+
+#: dynamic-tags/FeaturedImageTag.php
+msgid "Featured Image"
+msgstr ""
+
+#: dynamic-tags/AuthorNameTag.php
+msgid "Author Name"
+msgstr ""
+
+#: dynamic-tags/AuthorBioTag.php
+msgid "Author Bio"
+msgstr ""
+
+#: dynamic-tags/PublishDateTag.php
+msgid "Publish Date"
+msgstr ""
+
+#: dynamic-tags/ModifiedDateTag.php
+msgid "Modified Date"
+msgstr ""
+
+#: dynamic-tags/CategoriesTag.php
+msgid "Post Categories"
+msgstr ""
+
+#: dynamic-tags/TagsTag.php
+msgid "Post Tags"
+msgstr ""
+
+#: dynamic-tags/SiteTitleTag.php
+msgid "Site Title"
+msgstr ""
+
+#: dynamic-tags/SiteTaglineTag.php
+msgid "Site Tagline"
+msgstr ""
+
+#: dynamic-tags/SiteLogoTag.php
+msgid "Site Logo"
+msgstr ""
+
+#: dynamic-tags/CustomFieldTag.php
+msgid "Custom Field"
+msgstr ""
+
+#: dynamic-tags/AcfFieldTag.php
+msgid "ACF Field"
+msgstr ""

@@ -1,0 +1,330 @@
+/**
+ * Dynamic Theme Builder — Frontend Styles
+ * Minimal utility styles for DTB widget output.
+ * Version: 1.0.0
+ */
+
+/* ================================================================
+   1. BASE UTILITIES
+   ================================================================ */
+.dtb-post-title,
+.dtb-post-excerpt,
+.dtb-post-content,
+.dtb-post-meta,
+.dtb-author-box,
+.dtb-related-posts,
+.dtb-post-navigation,
+.dtb-reading-time,
+.dtb-breadcrumbs,
+.dtb-share-buttons,
+.dtb-post-comments {
+    box-sizing: border-box;
+}
+
+/* ================================================================
+   2. POST META
+   ================================================================ */
+.dtb-post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: .875em;
+}
+
+.dtb-meta-separator {
+    color: currentColor;
+    opacity: .4;
+}
+
+.dtb-meta-item a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.dtb-meta-item a:hover {
+    text-decoration: underline;
+}
+
+/* ================================================================
+   3. FEATURED IMAGE
+   ================================================================ */
+.dtb-featured-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.dtb-no-image {
+    background: #f3f4f6;
+    min-height: 200px;
+    border-radius: 8px;
+}
+
+/* ================================================================
+   4. AUTHOR BOX
+   ================================================================ */
+.dtb-author-box {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.dtb-author-avatar .dtb-avatar {
+    border-radius: 50%;
+    display: block;
+}
+
+.dtb-author-info {
+    flex: 1;
+}
+
+.dtb-author-name {
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.dtb-author-name a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.dtb-author-bio {
+    opacity: .75;
+    line-height: 1.6;
+}
+
+/* ================================================================
+   5. RELATED POSTS
+   ================================================================ */
+.dtb-related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.dtb-related-card {
+    overflow: hidden;
+}
+
+.dtb-related-card__thumb {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.dtb-related-card__thumb img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+}
+
+.dtb-related-card__title {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.dtb-related-card__title a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.dtb-related-card__date {
+    font-size: .8em;
+    opacity: .6;
+}
+
+@media (max-width: 768px) {
+    .dtb-related-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================================================================
+   6. POST NAVIGATION
+   ================================================================ */
+.dtb-post-navigation {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.dtb-nav-prev { text-align: left; }
+.dtb-nav-next { text-align: right; }
+
+.dtb-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.dtb-nav-label {
+    display: block;
+    font-size: .75em;
+    opacity: .6;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    margin-bottom: 4px;
+}
+
+.dtb-nav-title {
+    display: block;
+    font-weight: 600;
+    font-size: .95em;
+}
+
+.dtb-nav-thumb {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+    .dtb-post-navigation {
+        grid-template-columns: 1fr;
+    }
+    .dtb-nav-next { text-align: left; }
+}
+
+/* ================================================================
+   7. BREADCRUMBS
+   ================================================================ */
+.dtb-breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: .875em;
+}
+
+.dtb-breadcrumbs a {
+    text-decoration: none;
+    color: inherit;
+    opacity: .7;
+}
+
+.dtb-breadcrumbs a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.dtb-breadcrumb-sep {
+    opacity: .4;
+    user-select: none;
+}
+
+/* ================================================================
+   8. SHARE BUTTONS
+   ================================================================ */
+.dtb-share-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.dtb-share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none !important;
+    font-weight: 600;
+    font-size: 13px;
+    transition: opacity .15s ease, transform .15s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.dtb-share-btn:hover {
+    opacity: .88;
+    transform: translateY(-2px);
+}
+
+.dtb-share-icon {
+    font-size: 15px;
+    line-height: 1;
+}
+
+/* ================================================================
+   9. READING TIME
+   ================================================================ */
+.dtb-reading-time {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* ================================================================
+   10. READ MORE LINK
+   ================================================================ */
+.dtb-read-more {
+    display: inline-block;
+    margin-top: 12px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.dtb-read-more:hover {
+    text-decoration: underline;
+}
+
+/* ================================================================
+   11. PLACEHOLDERS (editor only)
+   ================================================================ */
+.dtb-placeholder {
+    background: repeating-linear-gradient(
+        -45deg,
+        #f3f4f6,
+        #f3f4f6 10px,
+        #e5e7eb 10px,
+        #e5e7eb 20px
+    );
+    border-radius: 6px;
+    padding: 32px;
+    text-align: center;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* ================================================================
+   12. ENTRY CONTENT RESET (for PostContent widget)
+   ================================================================ */
+.dtb-post-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.dtb-post-content table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.dtb-post-content table td,
+.dtb-post-content table th {
+    border: 1px solid #e5e7eb;
+    padding: 8px 12px;
+}
+
+.dtb-post-content blockquote {
+    border-left: 4px solid #7c3aed;
+    padding: 12px 20px;
+    margin: 20px 0;
+    font-style: italic;
+    background: #faf5ff;
+}
+
+.dtb-post-content pre {
+    background: #1e1b4b;
+    color: #e0e7ff;
+    padding: 16px 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: .875em;
+    line-height: 1.7;
+}

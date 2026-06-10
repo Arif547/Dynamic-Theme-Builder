@@ -1,0 +1,29 @@
+{
+	"name": "dynamic-theme-builder/dynamic-theme-builder",
+	"description": "A complete Theme Builder system for Elementor Free.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "Dynamic Theme Builder",
+			"email": "hello@example.com"
+		}
+	],
+	"require": {
+		"php": ">=8.0"
+	},
+	"autoload": {
+		"psr-4": {
+			"DynamicThemeBuilder\\": "includes/",
+			"DynamicThemeBuilder\\Admin\\": "admin/",
+			"DynamicThemeBuilder\\Frontend\\": "frontend/",
+			"DynamicThemeBuilder\\Conditions\\": "conditions/",
+			"DynamicThemeBuilder\\Widgets\\": "widgets/",
+			"DynamicThemeBuilder\\DynamicTags\\": "dynamic-tags/"
+		}
+	},
+	"config": {
+		"optimize-autoloader": true,
+		"classmap-authoritative": true
+	}
+}
